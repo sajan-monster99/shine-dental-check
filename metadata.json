@@ -1,0 +1,6 @@
+{
+  "name": "Shine Dental",
+  "description": "Kathmandu's premier sanctuary for oral wellness and aesthetic dental mastery. Crafted for phones and desktops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
